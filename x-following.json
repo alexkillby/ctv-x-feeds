@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-11-28T00:47:31.702Z",
-  "total_following_scanned": 1826,
+  "updated_at": "2026-12-01T16:48:50.871Z",
+  "total_following_scanned": 1830,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "yacinelearning",
+      "name": "Yacine Mahdid",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@yacinelearning)"
     },
     {
       "handle": "arvinfarsyad",
@@ -1230,6 +1237,13 @@
       "subtitle": "Live Broadcast • X (@theneonrequiem)"
     },
     {
+      "handle": "Navythunder808",
+      "name": "Paul",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@Navythunder808)"
+    },
+    {
       "handle": "spqr_sulla",
       "name": "Sulla",
       "followers_count": 0,
@@ -1664,13 +1678,6 @@
       "subtitle": "Live Broadcast • X (@BenMulroney)"
     },
     {
-      "handle": "dillon_mulroy",
-      "name": "Dillon Mulroy",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@dillon_mulroy)"
-    },
-    {
       "handle": "julianpeterson1",
       "name": "Julian Peterson",
       "followers_count": 0,
@@ -1704,6 +1711,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@jinhan8)"
+    },
+    {
+      "handle": "goddek",
+      "name": "Dr. Simon",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@goddek)"
     },
     {
       "handle": "Gemini_Notebook",
@@ -2267,7 +2281,7 @@
     },
     {
       "handle": "bmptrsn",
-      "name": "brayden petersen",
+      "name": "brayden petersen 毛嘉鿋",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@bmptrsn)"
@@ -2743,7 +2757,7 @@
     },
     {
       "handle": "QiLikeCheetah",
-      "name": "Qi Cao, Chargebacks Terminator 🦾",
+      "name": "Qi, Chargebacks Terminator 🦾",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@QiLikeCheetah)"
@@ -5248,13 +5262,6 @@
       "subtitle": "Live Broadcast • X (@TimTierney)"
     },
     {
-      "handle": "jennifertchan",
-      "name": "Jennifer Taylor Chan",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@jennifertchan)"
-    },
-    {
       "handle": "ISED_CA",
       "name": "ISED",
       "followers_count": 0,
@@ -6760,6 +6767,20 @@
       "subtitle": "Live Broadcast • X (@gregjames)"
     },
     {
+      "handle": "dailylesliec",
+      "name": "daily leslie cheung 張國榮 / 장국영",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@dailylesliec)"
+    },
+    {
+      "handle": "RelatableGayi",
+      "name": "Gay Culture Memes 🏳️‍🌈",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@RelatableGayi)"
+    },
+    {
       "handle": "scotthoho",
       "name": "Scott Ho",
       "followers_count": 0,
@@ -7096,13 +7117,6 @@
       "subtitle": "Live Broadcast • X (@cheetoandblaze)"
     },
     {
-      "handle": "Navythunder808",
-      "name": "Paul",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@Navythunder808)"
-    },
-    {
       "handle": "andyyen",
       "name": "Andy Yen",
       "followers_count": 0,
@@ -7278,18 +7292,18 @@
       "subtitle": "Live Broadcast • X (@GarrettRWang)"
     },
     {
+      "handle": "dillon_mulroy",
+      "name": "Dillon Mulroy",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@dillon_mulroy)"
+    },
+    {
       "handle": "essay_app",
       "name": "Essay",
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@essay_app)"
-    },
-    {
-      "handle": "goddek",
-      "name": "Dr. Simon",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@goddek)"
     },
     {
       "handle": "SteveWiesbaden",
@@ -7619,6 +7633,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@DominicCardy)"
+    },
+    {
+      "handle": "thejaustin",
+      "name": "that austin guy",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@thejaustin)"
     },
     {
       "handle": "HorizonOttawa",
@@ -9866,6 +9887,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@MannyJacinto)"
+    },
+    {
+      "handle": "jennifertchan",
+      "name": "Jennifer Taylor Chan",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@jennifertchan)"
     },
     {
       "handle": "MarcGarneau",
