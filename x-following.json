@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-01T16:48:50.871Z",
-  "total_following_scanned": 1830,
+  "updated_at": "2026-12-02T22:44:48.619Z",
+  "total_following_scanned": 1831,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -19,18 +19,18 @@
       "subtitle": "Live Broadcast • X (@TWiT)"
     },
     {
+      "handle": "umiriku",
+      "name": "うみりく",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@umiriku)"
+    },
+    {
       "handle": "yacinelearning",
       "name": "Yacine Mahdid",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@yacinelearning)"
-    },
-    {
-      "handle": "arvinfarsyad",
-      "name": "arvin/vinny",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@arvinfarsyad)"
     },
     {
       "handle": "ansonlin",
@@ -6634,6 +6634,13 @@
       "subtitle": "Live Broadcast • X (@MargaretAtwood)"
     },
     {
+      "handle": "andrewprocter",
+      "name": "Andrew Procter",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@andrewprocter)"
+    },
+    {
       "handle": "guardianworld",
       "name": "Guardian World",
       "followers_count": 0,
@@ -6779,6 +6786,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@RelatableGayi)"
+    },
+    {
+      "handle": "arvinfarsyad",
+      "name": "arvin/vinny",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@arvinfarsyad)"
     },
     {
       "handle": "scotthoho",
@@ -7857,6 +7871,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@thurrott)"
+    },
+    {
+      "handle": "bfour_88",
+      "name": "Bari B. 🇨🇦",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@bfour_88)"
     },
     {
       "handle": "skatingpj",
@@ -9875,13 +9896,6 @@
       "subtitle": "Live Broadcast • X (@RideauHall)"
     },
     {
-      "handle": "craigmillr",
-      "name": "Craig Miller",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@craigmillr)"
-    },
-    {
       "handle": "MannyJacinto",
       "name": "Manny Jacinto",
       "followers_count": 0,
@@ -11150,7 +11164,7 @@
     },
     {
       "handle": "ncasenmare",
-      "name": "Nicky Case · 🐘 mas.to/@ncase",
+      "name": "Nicky Case",
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@ncasenmare)"
@@ -12379,13 +12393,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@CanadianGreens)"
-    },
-    {
-      "handle": "andrewprocter",
-      "name": "Andrew Procter",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@andrewprocter)"
     },
     {
       "handle": "kaylee_des_og",
