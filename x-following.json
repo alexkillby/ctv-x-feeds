@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-02T22:44:48.619Z",
-  "total_following_scanned": 1831,
+  "updated_at": "2026-12-04T21:57:33.290Z",
+  "total_following_scanned": 1833,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "1Password",
+      "name": "1Password",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@1Password)"
     },
     {
       "handle": "umiriku",
@@ -1167,6 +1174,13 @@
       "subtitle": "Live Broadcast • X (@wyntonmarsalis)"
     },
     {
+      "handle": "agedchenpi",
+      "name": "chenpi",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@agedchenpi)"
+    },
+    {
       "handle": "XNews",
       "name": "News",
       "followers_count": 0,
@@ -1503,13 +1517,6 @@
       "subtitle": "Live Broadcast • X (@Ch_JesusChrist)"
     },
     {
-      "handle": "daniel_vargo",
-      "name": "Daniel Vargo",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@daniel_vargo)"
-    },
-    {
       "handle": "daniel_nguyenx",
       "name": "Daniel Nguyen",
       "followers_count": 0,
@@ -1676,6 +1683,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@BenMulroney)"
+    },
+    {
+      "handle": "dillon_mulroy",
+      "name": "Dillon Mulroy",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@dillon_mulroy)"
     },
     {
       "handle": "julianpeterson1",
@@ -6774,6 +6788,13 @@
       "subtitle": "Live Broadcast • X (@gregjames)"
     },
     {
+      "handle": "Amorrr20560211",
+      "name": "Amorrr",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@Amorrr20560211)"
+    },
+    {
       "handle": "dailylesliec",
       "name": "daily leslie cheung 張國榮 / 장국영",
       "followers_count": 0,
@@ -6859,7 +6880,7 @@
     },
     {
       "handle": "MInthenow70635",
-      "name": "A True Liberal 🇬🇧 🏳️‍🌈",
+      "name": "A True Liberal",
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@MInthenow70635)"
@@ -7304,13 +7325,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@GarrettRWang)"
-    },
-    {
-      "handle": "dillon_mulroy",
-      "name": "Dillon Mulroy",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@dillon_mulroy)"
     },
     {
       "handle": "essay_app",
