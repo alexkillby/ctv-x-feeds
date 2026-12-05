@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-04T21:57:33.290Z",
-  "total_following_scanned": 1833,
+  "updated_at": "2026-12-05T22:26:22.434Z",
+  "total_following_scanned": 1834,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -1097,13 +1097,6 @@
       "subtitle": "Live Broadcast • X (@alexathallow)"
     },
     {
-      "handle": "wyattsharpe8",
-      "name": "Wyatt Sharpe",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@wyattsharpe8)"
-    },
-    {
       "handle": "lukedepulford",
       "name": "Luke de Pulford",
       "followers_count": 0,
@@ -1119,7 +1112,7 @@
     },
     {
       "handle": "LawgicalXX",
-      "name": "Tatyana L",
+      "name": "Tatyana",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@LawgicalXX)"
@@ -1515,6 +1508,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@Ch_JesusChrist)"
+    },
+    {
+      "handle": "daniel_vargo",
+      "name": "Daniel Vargo",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@daniel_vargo)"
     },
     {
       "handle": "daniel_nguyenx",
@@ -2068,13 +2068,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@lindayaX)"
-    },
-    {
-      "handle": "cremieuxrecueil",
-      "name": "Crémieux",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@cremieuxrecueil)"
     },
     {
       "handle": "TheChiefNerd",
@@ -7117,6 +7110,13 @@
       "subtitle": "Live Broadcast • X (@TabloSupport)"
     },
     {
+      "handle": "wyattsharpe8",
+      "name": "Wyatt Sharpe",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@wyattsharpe8)"
+    },
+    {
       "handle": "MiahMiah76",
       "name": "M",
       "followers_count": 0,
@@ -7451,6 +7451,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@candypixie94)"
+    },
+    {
+      "handle": "cremieuxrecueil",
+      "name": "Crémieux",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@cremieuxrecueil)"
     },
     {
       "handle": "K_Killby",
