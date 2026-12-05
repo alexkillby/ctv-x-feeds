@@ -1,11 +1,33 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-01T16:50:05.092Z",
+  "updated_at": "2026-12-05T22:27:33.575Z",
   "min_duration_seconds": 900,
   "window_days": 30,
-  "total_videos": 2,
+  "total_videos": 3,
   "videos": [
+    {
+      "tweet_id": "2128864565987561523",
+      "handle": "teddywang86",
+      "author_name": "teddywang86",
+      "title": "I Met the Director Building Dream Worlds With AI Tools (2025) @glumlot_",
+      "published_at_ms": 1796395839000,
+      "published_at": "2026-12-04T14:50:39.000Z",
+      "duration_seconds": 4942,
+      "stream_url": "https://video.twimg.com/amplify_video/2128862342310203392/pl/tykE64aXQBBz7Kln.m3u8?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128862342310203392/img/qBl11ldevq_CUIWs.jpg"
+    },
+    {
+      "tweet_id": "2128688134879899829",
+      "handle": "teddywang86",
+      "author_name": "teddywang86",
+      "title": "I Gave Her Every AI Test I Know (Featuring the human behind AI Emma) @ CocoGoffney",
+      "published_at_ms": 1796353775000,
+      "published_at": "2026-12-04T03:09:35.000Z",
+      "duration_seconds": 1302,
+      "stream_url": "https://video.twimg.com/amplify_video/2128684999746732032/pl/6857VAmIz2-G9dKj.m3u8?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128684999746732032/img/8GisJ3DCsSBLN2wy.jpg"
+    },
     {
       "tweet_id": "2124994713313018092",
       "handle": "SmithaKolan",
@@ -16,17 +38,6 @@
       "duration_seconds": 1650,
       "stream_url": "https://video.twimg.com/amplify_video/2124990583206817792/pl/Gmr4MxFtTiYuj73X.m3u8?tag=29&v=c2a",
       "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2124990583206817792/img/WkZWaz3CpEsvxFKL.jpg"
-    },
-    {
-      "tweet_id": "2124892673056366948",
-      "handle": "teddywang86",
-      "author_name": "teddywang86",
-      "title": "I Tried 1 New AI Tool Every Day for 365 Days.",
-      "published_at_ms": 1795448866000,
-      "published_at": "2026-11-23T15:47:46.000Z",
-      "duration_seconds": 1067,
-      "stream_url": "https://video.twimg.com/amplify_video/2124892128090443776/pl/ECOjANnnMN6D-vQB.m3u8?tag=29",
-      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2124892128090443776/img/4uwMfqb6md1Cf5gv.jpg"
     }
   ]
 }
