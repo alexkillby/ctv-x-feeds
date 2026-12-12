@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-05T22:26:22.434Z",
-  "total_following_scanned": 1834,
+  "updated_at": "2026-12-12T03:30:00.847Z",
+  "total_following_scanned": 1844,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,41 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "VideosAICant",
+      "name": "Videos AI Could Never Recreate",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@VideosAICant)"
+    },
+    {
+      "handle": "wstone_bd",
+      "name": "Will",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@wstone_bd)"
+    },
+    {
+      "handle": "kojiandshiba",
+      "name": "Shiba and Koji",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@kojiandshiba)"
+    },
+    {
+      "handle": "mlaurencechen",
+      "name": "Matthew Chen",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@mlaurencechen)"
+    },
+    {
+      "handle": "RealBruceLou",
+      "name": "Bruce Lou",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@RealBruceLou)"
     },
     {
       "handle": "1Password",
@@ -166,11 +201,11 @@
       "subtitle": "Live Broadcast • X (@lejeunesimon)"
     },
     {
-      "handle": "WanderingVan6",
-      "name": "The Wanderer_浪人",
+      "handle": "TheNomad1015",
+      "name": "Real BB",
       "followers_count": 0,
       "verified": true,
-      "subtitle": "Live Broadcast • X (@WanderingVan6)"
+      "subtitle": "Live Broadcast • X (@TheNomad1015)"
     },
     {
       "handle": "rezoundous",
@@ -797,7 +832,7 @@
     },
     {
       "handle": "nickshirleyy",
-      "name": "Nick shirley",
+      "name": "Nick Shirley",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@nickshirleyy)"
@@ -1622,6 +1657,13 @@
       "subtitle": "Live Broadcast • X (@JacksonOswalt)"
     },
     {
+      "handle": "SaskLass",
+      "name": "SaskLass",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@SaskLass)"
+    },
+    {
       "handle": "jposhaughnessy",
       "name": "Jim O'Shaughnessy",
       "followers_count": 0,
@@ -1728,7 +1770,7 @@
     },
     {
       "handle": "goddek",
-      "name": "Dr. Simon",
+      "name": "Dr. Simon Goddek",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@goddek)"
@@ -2070,6 +2112,13 @@
       "subtitle": "Live Broadcast • X (@lindayaX)"
     },
     {
+      "handle": "cremieuxrecueil",
+      "name": "Crémieux",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@cremieuxrecueil)"
+    },
+    {
       "handle": "TheChiefNerd",
       "name": "Chief Nerd",
       "followers_count": 0,
@@ -2302,7 +2351,7 @@
     },
     {
       "handle": "jonliedtke",
-      "name": "Jon Liedtke יוני שמואל לידקי",
+      "name": "Jon Liedtke",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@jonliedtke)"
@@ -2516,6 +2565,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TheNewsForum_)"
+    },
+    {
+      "handle": "ryanlpainter",
+      "name": "Ryan Painter",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@ryanlpainter)"
     },
     {
       "handle": "JohnathanBi",
@@ -6781,6 +6837,20 @@
       "subtitle": "Live Broadcast • X (@gregjames)"
     },
     {
+      "handle": "CipsOntario",
+      "name": "CIPS Ontario",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@CipsOntario)"
+    },
+    {
+      "handle": "_kazu1295",
+      "name": "かず",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@_kazu1295)"
+    },
+    {
       "handle": "Amorrr20560211",
       "name": "Amorrr",
       "followers_count": 0,
@@ -6795,11 +6865,11 @@
       "subtitle": "Live Broadcast • X (@dailylesliec)"
     },
     {
-      "handle": "RelatableGayi",
-      "name": "Gay Culture Memes 🏳️‍🌈",
+      "handle": "GayMemeDaily",
+      "name": "Gay Daily 🏳️‍🌈",
       "followers_count": 0,
       "verified": false,
-      "subtitle": "Live Broadcast • X (@RelatableGayi)"
+      "subtitle": "Live Broadcast • X (@GayMemeDaily)"
     },
     {
       "handle": "arvinfarsyad",
@@ -7453,13 +7523,6 @@
       "subtitle": "Live Broadcast • X (@candypixie94)"
     },
     {
-      "handle": "cremieuxrecueil",
-      "name": "Crémieux",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@cremieuxrecueil)"
-    },
-    {
       "handle": "K_Killby",
       "name": "Kevin Killby",
       "followers_count": 0,
@@ -7472,6 +7535,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@Kyle_Duggan)"
+    },
+    {
+      "handle": "ht_9944",
+      "name": "HT🍁🪿",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@ht_9944)"
     },
     {
       "handle": "onlystresstoday",
@@ -7496,7 +7566,7 @@
     },
     {
       "handle": "rmohamed_yow",
-      "name": "Rahim Mohamed🌴",
+      "name": "Rahim Mohamed",
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@rmohamed_yow)"
@@ -8867,6 +8937,13 @@
       "subtitle": "Live Broadcast • X (@keikoinboston)"
     },
     {
+      "handle": "TerranceKwok",
+      "name": "Terrance",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@TerranceKwok)"
+    },
+    {
       "handle": "KeatonPatti",
       "name": "Keaton Patti",
       "followers_count": 0,
@@ -10048,13 +10125,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@JONMANIA)"
-    },
-    {
-      "handle": "mkiss1489",
-      "name": "mkiss",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@mkiss1489)"
     },
     {
       "handle": "JonathanYeap",
