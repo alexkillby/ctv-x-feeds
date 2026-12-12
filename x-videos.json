@@ -1,22 +1,11 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-05T22:27:33.575Z",
+  "updated_at": "2026-12-12T03:31:14.226Z",
   "min_duration_seconds": 900,
   "window_days": 30,
-  "total_videos": 3,
+  "total_videos": 2,
   "videos": [
-    {
-      "tweet_id": "2128864565987561523",
-      "handle": "teddywang86",
-      "author_name": "teddywang86",
-      "title": "I Met the Director Building Dream Worlds With AI Tools (2025) @glumlot_",
-      "published_at_ms": 1796395839000,
-      "published_at": "2026-12-04T14:50:39.000Z",
-      "duration_seconds": 4942,
-      "stream_url": "https://video.twimg.com/amplify_video/2128862342310203392/pl/tykE64aXQBBz7Kln.m3u8?tag=29",
-      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128862342310203392/img/qBl11ldevq_CUIWs.jpg"
-    },
     {
       "tweet_id": "2128688134879899829",
       "handle": "teddywang86",
