@@ -1,22 +1,11 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-12T03:31:14.226Z",
+  "updated_at": "2026-12-13T19:33:31.943Z",
   "min_duration_seconds": 900,
   "window_days": 30,
-  "total_videos": 2,
+  "total_videos": 1,
   "videos": [
-    {
-      "tweet_id": "2128688134879899829",
-      "handle": "teddywang86",
-      "author_name": "teddywang86",
-      "title": "I Gave Her Every AI Test I Know (Featuring the human behind AI Emma) @ CocoGoffney",
-      "published_at_ms": 1796353775000,
-      "published_at": "2026-12-04T03:09:35.000Z",
-      "duration_seconds": 1302,
-      "stream_url": "https://video.twimg.com/amplify_video/2128684999746732032/pl/6857VAmIz2-G9dKj.m3u8?tag=29",
-      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128684999746732032/img/8GisJ3DCsSBLN2wy.jpg"
-    },
     {
       "tweet_id": "2124994713313018092",
       "handle": "SmithaKolan",
