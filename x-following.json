@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-12T03:30:00.847Z",
-  "total_following_scanned": 1844,
+  "updated_at": "2026-12-13T19:32:18.323Z",
+  "total_following_scanned": 1847,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,20 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "iPaulCanada",
+      "name": "iPaul",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@iPaulCanada)"
+    },
+    {
+      "handle": "RealCanuck",
+      "name": "Real Canuck",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@RealCanuck)"
     },
     {
       "handle": "VideosAICant",
@@ -2630,13 +2644,6 @@
       "subtitle": "Live Broadcast • X (@realDailyWire)"
     },
     {
-      "handle": "bryancsk",
-      "name": "Bryan Cheong",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@bryancsk)"
-    },
-    {
       "handle": "DGclassics",
       "name": "Deutsche Grammophon (DG)",
       "followers_count": 0,
@@ -3463,6 +3470,13 @@
       "subtitle": "Live Broadcast • X (@archi_tradition)"
     },
     {
+      "handle": "AhmadAlhendawi",
+      "name": "Ahmad Alhendawi",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@AhmadAlhendawi)"
+    },
+    {
       "handle": "feeonline",
       "name": "Foundation for Economic Education",
       "followers_count": 0,
@@ -3839,13 +3853,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@XVanFleet)"
-    },
-    {
-      "handle": "ericmigi",
-      "name": "Eric Migicovsky",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@ericmigi)"
     },
     {
       "handle": "XDevelopers",
@@ -4378,13 +4385,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@carolmswain)"
-    },
-    {
-      "handle": "beeper",
-      "name": "Beeper",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@beeper)"
     },
     {
       "handle": "TheHubCanada",
@@ -6837,6 +6837,20 @@
       "subtitle": "Live Broadcast • X (@gregjames)"
     },
     {
+      "handle": "GeraldKee399410",
+      "name": "Jie Qi",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@GeraldKee399410)"
+    },
+    {
+      "handle": "printemps_ben",
+      "name": "笨笨Ben的春天🇨🇦",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@printemps_ben)"
+    },
+    {
       "handle": "CipsOntario",
       "name": "CIPS Ontario",
       "followers_count": 0,
@@ -6865,11 +6879,11 @@
       "subtitle": "Live Broadcast • X (@dailylesliec)"
     },
     {
-      "handle": "GayMemeDaily",
-      "name": "Gay Daily 🏳️‍🌈",
+      "handle": "InternetGayFun",
+      "name": "Internet Gay 🌈",
       "followers_count": 0,
       "verified": false,
-      "subtitle": "Live Broadcast • X (@GayMemeDaily)"
+      "subtitle": "Live Broadcast • X (@InternetGayFun)"
     },
     {
       "handle": "arvinfarsyad",
@@ -8342,13 +8356,6 @@
       "subtitle": "Live Broadcast • X (@AnaPoilievre)"
     },
     {
-      "handle": "AhmadAlhendawi",
-      "name": "Ahmad Alhendawi",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@AhmadAlhendawi)"
-    },
-    {
       "handle": "GylesB1",
       "name": "Gyles Brandreth",
       "followers_count": 0,
@@ -8720,6 +8727,13 @@
       "subtitle": "Live Broadcast • X (@Canadian_Crown)"
     },
     {
+      "handle": "ericmigi",
+      "name": "Eric Migicovsky",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@ericmigi)"
+    },
+    {
       "handle": "613STEVE",
       "name": "Stephen Hickson",
       "followers_count": 0,
@@ -8970,6 +8984,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@Easy_Cover)"
+    },
+    {
+      "handle": "beeper",
+      "name": "Beeper",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@beeper)"
     },
     {
       "handle": "VirginPlusCare",
