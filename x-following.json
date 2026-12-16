@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-13T19:32:18.323Z",
-  "total_following_scanned": 1847,
+  "updated_at": "2026-12-16T16:01:14.480Z",
+  "total_following_scanned": 1848,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -1144,6 +1144,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@alexathallow)"
+    },
+    {
+      "handle": "wyattsharpe8",
+      "name": "Wyatt Sharpe",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@wyattsharpe8)"
     },
     {
       "handle": "lukedepulford",
@@ -2644,6 +2651,13 @@
       "subtitle": "Live Broadcast • X (@realDailyWire)"
     },
     {
+      "handle": "bryancsk",
+      "name": "Bryan Cheong",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@bryancsk)"
+    },
+    {
       "handle": "DGclassics",
       "name": "Deutsche Grammophon (DG)",
       "followers_count": 0,
@@ -2826,6 +2840,13 @@
       "subtitle": "Live Broadcast • X (@DavidColetto)"
     },
     {
+      "handle": "hvgzoo",
+      "name": "Hugoツ",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@hvgzoo)"
+    },
+    {
       "handle": "QiLikeCheetah",
       "name": "Qi, Chargebacks Terminator 🦾",
       "followers_count": 0,
@@ -2936,13 +2957,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@ModdedQuad)"
-    },
-    {
-      "handle": "anthonykfho",
-      "name": "Anthony Ho",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@anthonykfho)"
     },
     {
       "handle": "EricDLombardi",
@@ -3414,6 +3428,13 @@
       "subtitle": "Live Broadcast • X (@NostalgiaFolder)"
     },
     {
+      "handle": "AidanMackeyON",
+      "name": "Aidan Mackey",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@AidanMackeyON)"
+    },
+    {
       "handle": "AlexanderPayton",
       "name": "Payton Alexander",
       "followers_count": 0,
@@ -3468,6 +3489,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@archi_tradition)"
+    },
+    {
+      "handle": "AnaPoilievre",
+      "name": "Anaida Poilievre",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@AnaPoilievre)"
     },
     {
       "handle": "AhmadAlhendawi",
@@ -5493,13 +5521,6 @@
       "subtitle": "Live Broadcast • X (@PeteLau)"
     },
     {
-      "handle": "_evanblass_",
-      "name": "Evan Blass",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@_evanblass_)"
-    },
-    {
       "handle": "lockheimer",
       "name": "Hiroshi Lockheimer",
       "followers_count": 0,
@@ -6942,13 +6963,6 @@
       "subtitle": "Live Broadcast • X (@mjyellowrose)"
     },
     {
-      "handle": "tbilisi_Weed_",
-      "name": "Jerico Abedania",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@tbilisi_Weed_)"
-    },
-    {
       "handle": "Steve_Pellerin1",
       "name": "Steve Pellerin",
       "followers_count": 0,
@@ -7192,13 +7206,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@TabloSupport)"
-    },
-    {
-      "handle": "wyattsharpe8",
-      "name": "Wyatt Sharpe",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@wyattsharpe8)"
     },
     {
       "handle": "MiahMiah76",
@@ -7936,13 +7943,6 @@
       "subtitle": "Live Broadcast • X (@klinkenborgen2)"
     },
     {
-      "handle": "hvgzoo",
-      "name": "Hugoツ",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@hvgzoo)"
-    },
-    {
       "handle": "adrianbatdev",
       "name": "Adrian Batista 👨‍💻🇧🇷",
       "followers_count": 0,
@@ -8039,6 +8039,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@CanadasNAC)"
+    },
+    {
+      "handle": "anthonykfho",
+      "name": "Anthony Ho",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@anthonykfho)"
     },
     {
       "handle": "gmacofglebe",
@@ -8293,11 +8300,11 @@
       "subtitle": "Live Broadcast • X (@LoriIdlout)"
     },
     {
-      "handle": "MercedesGlobal",
+      "handle": "Mercedes_Globe",
       "name": "Mercedes Stephenson",
       "followers_count": 0,
       "verified": false,
-      "subtitle": "Live Broadcast • X (@MercedesGlobal)"
+      "subtitle": "Live Broadcast • X (@Mercedes_Globe)"
     },
     {
       "handle": "CandiceDion10",
@@ -8347,13 +8354,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@EdinburghTattoo)"
-    },
-    {
-      "handle": "AnaPoilievre",
-      "name": "Anaida Poilievre",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@AnaPoilievre)"
     },
     {
       "handle": "GylesB1",
@@ -10265,6 +10265,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@preetbanerjee)"
+    },
+    {
+      "handle": "_evanblass_",
+      "name": "Evan Blass",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@_evanblass_)"
     },
     {
       "handle": "barrychoi",
