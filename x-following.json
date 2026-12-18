@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-16T16:01:14.480Z",
-  "total_following_scanned": 1848,
+  "updated_at": "2026-12-18T16:13:52.936Z",
+  "total_following_scanned": 1850,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "joshyxhai",
+      "name": "Joshy and Hai",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@joshyxhai)"
     },
     {
       "handle": "iPaulCanada",
@@ -524,7 +531,7 @@
     },
     {
       "handle": "usembassyottawa",
-      "name": "U.S. Embassy Ottawa",
+      "name": "U.S. Embassy in Canada",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@usembassyottawa)"
@@ -2973,6 +2980,13 @@
       "subtitle": "Live Broadcast • X (@WarintheFuture)"
     },
     {
+      "handle": "KeiWatanabe17",
+      "name": "Kei Watanabe",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@KeiWatanabe17)"
+    },
+    {
       "handle": "Gartner_inc",
       "name": "Gartner",
       "followers_count": 0,
@@ -3286,13 +3300,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@benjaminfelix)"
-    },
-    {
-      "handle": "p_m_robinson",
-      "name": "Peter Robinson",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@p_m_robinson)"
     },
     {
       "handle": "CanadasMiliHist",
@@ -5519,6 +5526,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@PeteLau)"
+    },
+    {
+      "handle": "_evanblass_",
+      "name": "Evan Blass",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@_evanblass_)"
     },
     {
       "handle": "lockheimer",
@@ -7929,6 +7943,13 @@
       "subtitle": "Live Broadcast • X (@CShujin)"
     },
     {
+      "handle": "kennethdavid",
+      "name": "Kenneth Cheung",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@kennethdavid)"
+    },
+    {
       "handle": "Patrick97956431",
       "name": "Patrick Hamilton",
       "followers_count": 0,
@@ -8053,13 +8074,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@gmacofglebe)"
-    },
-    {
-      "handle": "KeiWatanabe17",
-      "name": "Kei Watanabe",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@KeiWatanabe17)"
     },
     {
       "handle": "infotechRG",
@@ -8284,6 +8298,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@GurkhaMuseum)"
+    },
+    {
+      "handle": "p_m_robinson",
+      "name": "Peter Robinson",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@p_m_robinson)"
     },
     {
       "handle": "Ruck2Remember",
@@ -10265,13 +10286,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@preetbanerjee)"
-    },
-    {
-      "handle": "_evanblass_",
-      "name": "Evan Blass",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@_evanblass_)"
     },
     {
       "handle": "barrychoi",
