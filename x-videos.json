@@ -1,21 +1,9 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-13T19:33:31.943Z",
+  "updated_at": "2026-12-20T21:05:43.160Z",
   "min_duration_seconds": 900,
   "window_days": 30,
-  "total_videos": 1,
-  "videos": [
-    {
-      "tweet_id": "2124994713313018092",
-      "handle": "SmithaKolan",
-      "author_name": "Smitha Kolan",
-      "title": "Google just dropped an entire roadmap to learn production-grade AI agent engineering that's only 27 minutes…",
-      "published_at_ms": 1795473194000,
-      "published_at": "2026-11-23T22:33:14.000Z",
-      "duration_seconds": 1650,
-      "stream_url": "https://video.twimg.com/amplify_video/2124990583206817792/pl/Gmr4MxFtTiYuj73X.m3u8?tag=29&v=c2a",
-      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2124990583206817792/img/WkZWaz3CpEsvxFKL.jpg"
-    }
-  ]
+  "total_videos": 0,
+  "videos": []
 }
