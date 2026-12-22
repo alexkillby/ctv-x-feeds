@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-20T21:05:11.361Z",
-  "total_following_scanned": 1849,
+  "updated_at": "2026-12-22T20:13:45.097Z",
+  "total_following_scanned": 1848,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -1167,13 +1167,6 @@
       "subtitle": "Live Broadcast • X (@deepseek_ai)"
     },
     {
-      "handle": "LawgicalXX",
-      "name": "Tatyana",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@LawgicalXX)"
-    },
-    {
       "handle": "johnkrausphotos",
       "name": "John Kraus",
       "followers_count": 0,
@@ -1539,7 +1532,7 @@
     },
     {
       "handle": "KatKanada_TM",
-      "name": "Kat Kanada 🏴",
+      "name": "⭕️ Kat Kanada",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@KatKanada_TM)"
@@ -2581,6 +2574,13 @@
       "subtitle": "Live Broadcast • X (@Neiloy)"
     },
     {
+      "handle": "thejaustin",
+      "name": "that austin guy",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@thejaustin)"
+    },
+    {
       "handle": "TheNewsForum_",
       "name": "The News Forum",
       "followers_count": 0,
@@ -2768,6 +2768,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@ColinDMello)"
+    },
+    {
+      "handle": "kennethdavid",
+      "name": "Kenneth Cheung",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@kennethdavid)"
     },
     {
       "handle": "DanielBordmanOG",
@@ -5353,6 +5360,13 @@
       "subtitle": "Live Broadcast • X (@TimTierney)"
     },
     {
+      "handle": "jennifertchan",
+      "name": "Jennifer Taylor Chan",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@jennifertchan)"
+    },
+    {
       "handle": "ISED_CA",
       "name": "ISED",
       "followers_count": 0,
@@ -6865,6 +6879,13 @@
       "subtitle": "Live Broadcast • X (@gregjames)"
     },
     {
+      "handle": "AdvenVilla",
+      "name": "Adven Villa",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@AdvenVilla)"
+    },
+    {
       "handle": "GeraldKee399410",
       "name": "Jie Qi",
       "followers_count": 0,
@@ -7768,13 +7789,6 @@
       "subtitle": "Live Broadcast • X (@DominicCardy)"
     },
     {
-      "handle": "thejaustin",
-      "name": "that austin guy",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@thejaustin)"
-    },
-    {
       "handle": "HorizonOttawa",
       "name": "Horizon Ottawa",
       "followers_count": 0,
@@ -7934,13 +7948,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@CShujin)"
-    },
-    {
-      "handle": "kennethdavid",
-      "name": "Kenneth Cheung",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@kennethdavid)"
     },
     {
       "handle": "Patrick97956431",
@@ -8963,13 +8970,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@keikoinboston)"
-    },
-    {
-      "handle": "TerranceKwok",
-      "name": "Terrance",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@TerranceKwok)"
     },
     {
       "handle": "KeatonPatti",
@@ -10034,13 +10034,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@MannyJacinto)"
-    },
-    {
-      "handle": "jennifertchan",
-      "name": "Jennifer Taylor Chan",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@jennifertchan)"
     },
     {
       "handle": "MarcGarneau",
