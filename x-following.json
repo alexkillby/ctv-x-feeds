@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-22T20:13:45.097Z",
-  "total_following_scanned": 1848,
+  "updated_at": "2026-12-25T00:08:24.210Z",
+  "total_following_scanned": 1854,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,34 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "macintogdev",
+      "name": "macintog",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@macintogdev)"
+    },
+    {
+      "handle": "wearelosingyou",
+      "name": "Matthew Lim",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@wearelosingyou)"
+    },
+    {
+      "handle": "FullStackNate",
+      "name": "Nathan",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@FullStackNate)"
+    },
+    {
+      "handle": "IntCyberDigest",
+      "name": "International Cyber Digest",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@IntCyberDigest)"
     },
     {
       "handle": "joshyxhai",
@@ -810,11 +838,25 @@
       "subtitle": "Live Broadcast • X (@shiri_shh)"
     },
     {
+      "handle": "TheReclamare",
+      "name": "The Reclamare",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@TheReclamare)"
+    },
+    {
       "handle": "CrimewatchTO",
       "name": "Toronto Crime Watch",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@CrimewatchTO)"
+    },
+    {
+      "handle": "haganknowsbest",
+      "name": "hagan",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@haganknowsbest)"
     },
     {
       "handle": "catsareblessing",
@@ -1006,13 +1048,6 @@
       "subtitle": "Live Broadcast • X (@tylerwatt)"
     },
     {
-      "handle": "PolemicistPunk",
-      "name": "A. J. A.",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@PolemicistPunk)"
-    },
-    {
       "handle": "KishanBagaria",
       "name": "Kishan Bagaria",
       "followers_count": 0,
@@ -1165,6 +1200,13 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@deepseek_ai)"
+    },
+    {
+      "handle": "LawgicalXX",
+      "name": "Tatyana",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@LawgicalXX)"
     },
     {
       "handle": "johnkrausphotos",
@@ -7033,13 +7075,6 @@
       "subtitle": "Live Broadcast • X (@porterairlines)"
     },
     {
-      "handle": "haganknowsbest",
-      "name": "hagan",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@haganknowsbest)"
-    },
-    {
       "handle": "The_RPSL",
       "name": "The Royal Philatelic Society London",
       "followers_count": 0,
@@ -7129,6 +7164,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@muromachi66)"
+    },
+    {
+      "handle": "PolemicistPunk",
+      "name": "A. J. A.",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@PolemicistPunk)"
     },
     {
       "handle": "DebateThoughts",
@@ -9561,7 +9603,7 @@
     },
     {
       "handle": "TheCatSaysMao",
-      "name": "Mao Almadrones",
+      "name": "Mao Almadrones 🎄🌟✝️",
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@TheCatSaysMao)"
