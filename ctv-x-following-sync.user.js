@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CTV News TV — Sync @alexkillby X Following List
 // @namespace    https://github.com/alexkillby/ctv-x-feeds
-// @version      1.2.4
+// @version      1.3.0
 // @description  Syncs @alexkillby's followed X accounts and long-form videos (15m+, last 30 days) automatically once per day to GitHub for CTV News Android TV.
 // @author       Alex Killby
 // @match        https://x.com/*
@@ -299,13 +299,21 @@
     const cutoffMs = Date.now() - VIDEO_WINDOW_MS;
     const collectedVideos = new Map();
     let apiResponsesSeen = 0;
+    let videoTweetsSeen = 0;
     let oldestSeenMs = Infinity;
     let lastActivityTick = 0;
+
+    const isGraphqlOrSearchUrl = (urlStr) => {
+      if (!urlStr) return false;
+      const u = String(urlStr);
+      return u.includes('/graphql/') || u.includes('/i/api/2/search/') || u.includes('SearchTimeline');
+    };
 
     const handleApiJson = (json) => {
       if (!json || typeof json !== 'object') return;
       apiResponsesSeen++;
       const res = extractLongFormVideosFromPayload(json, null, collectedVideos, cutoffMs);
+      videoTweetsSeen += res.videoTweetsSeen || 0;
       if (res.oldestSeenMs < oldestSeenMs) {
         oldestSeenMs = res.oldestSeenMs;
       }
@@ -319,7 +327,7 @@
         targetWin.fetch = function (...args) {
           const reqUrl = typeof args[0] === 'string' ? args[0] : args[0]?.url || '';
           const p = origFetch.apply(this, args);
-          if (reqUrl.includes('/i/api/graphql/') || reqUrl.includes('/i/api/2/search/')) {
+          if (isGraphqlOrSearchUrl(reqUrl)) {
             p.then((resp) => {
               if (resp && resp.ok) {
                 resp
@@ -345,7 +353,7 @@
           return origOpen.call(this, method, url, ...rest);
         };
         OrigXHR.prototype.send = function (...args) {
-          if (this.__ctvUrl && (this.__ctvUrl.includes('/i/api/graphql/') || this.__ctvUrl.includes('/i/api/2/search/'))) {
+          if (isGraphqlOrSearchUrl(this.__ctvUrl)) {
             this.addEventListener('load', () => {
               try {
                 if (this.status >= 200 && this.status < 300 && this.responseText) {
@@ -364,7 +372,7 @@
       let ticks = 0;
       let lastResponseCount = apiResponsesSeen;
       let lastVideoCount = collectedVideos.size;
-      const MAX_TICKS = 35;
+      const MAX_TICKS = 30;
 
       const timer = setInterval(() => {
         ticks++;
@@ -381,18 +389,20 @@
 
         const idleTicks = ticks - lastActivityTick;
         const reachedCutoff = oldestSeenMs < cutoffMs && ticks >= 4;
-        if (reachedCutoff || (apiResponsesSeen > 0 && idleTicks >= 6) || idleTicks >= 10 || ticks >= MAX_TICKS) {
+        if (reachedCutoff || (apiResponsesSeen > 0 && idleTicks >= 5) || idleTicks >= 9 || ticks >= MAX_TICKS) {
           clearInterval(timer);
           window.parent.postMessage(
             {
               source: MSG_SOURCE,
               type: 'VIDEO_HARVEST_COMPLETE',
-              videos: Array.from(collectedVideos.values())
+              videos: Array.from(collectedVideos.values()),
+              apiResponsesSeen,
+              videoTweetsSeen
             },
             location.origin
           );
         }
-      }, 1200);
+      }, 1100);
     };
 
     if (document.readyState === 'complete' || document.readyState === 'interactive') {
@@ -867,6 +877,7 @@
     let bottomCursor = null;
     let reachedEnd = false;
     let oldestSeenMs = Infinity;
+    let videoTweetsSeen = 0;
 
     const recordCandidate = ({
       tweetId,
@@ -879,6 +890,7 @@
       thumbnailUrl
     }) => {
       if (!tweetId || !handle || !streamUrl) return;
+      videoTweetsSeen++;
       const cleanHandle = String(handle).replace(/^@+/, '').trim();
       if (!cleanHandle) return;
       if (followedSet && followedSet.size > 0 && !followedSet.has(cleanHandle.toLowerCase())) return;
@@ -918,7 +930,7 @@
         const media = t.extended_entities?.media || t.entities?.media || [];
         for (const m of media) {
           if (!m?.video_info) continue;
-          const durationMs = Number(m.video_info.duration_millis) || 0;
+          const durationMs = Number(m.video_info.duration_millis || m.video_info.duration_ms || m.video_info.durationMillis) || 0;
           const streamUrl = pickBestVideoStreamUrl(m.video_info.variants);
           recordCandidate({
             tweetId: t.id_str,
@@ -935,12 +947,18 @@
       }
     }
 
-    function walk(node) {
-      if (!node || typeof node !== 'object') return;
-      if (Array.isArray(node)) {
-        for (const item of node) walk(item);
+    function walk(rawNode) {
+      if (!rawNode || typeof rawNode !== 'object') return;
+      if (Array.isArray(rawNode)) {
+        for (const item of rawNode) walk(item);
         return;
       }
+
+      // Unwrap TweetWithVisibilityResults if present
+      const node =
+        rawNode.__typename === 'TweetWithVisibilityResults' && rawNode.tweet && typeof rawNode.tweet === 'object'
+          ? rawNode.tweet
+          : rawNode;
 
       const cType = node.cursor_type || node.cursorType;
       if (cType === 'Bottom' && typeof node.value === 'string') {
@@ -951,13 +969,22 @@
       // Inspect 2026 x-web and legacy GraphQL Tweet objects
       const isTweet =
         node.__typename === 'Tweet' ||
-        (node.rest_id && (node.media_entities2 || node.details || node.legacy?.extended_entities));
+        (node.rest_id &&
+          (node.media_entities2 || node.media_entities || node.details || node.legacy?.extended_entities));
 
       if (isTweet && !node.retweeted_status_result && !node.legacy?.retweeted_status_result) {
         const tweetId = String(node.rest_id || node.legacy?.id_str || '').trim();
-        const userRes = node.core?.user_results?.result;
-        const handle = userRes?.core?.screen_name || userRes?.legacy?.screen_name || '';
-        const authorName = userRes?.core?.name || userRes?.legacy?.name || handle;
+        const userRes = node.core?.user_results?.result || node.core?.user_result?.result;
+        const handle =
+          userRes?.core?.screen_name ||
+          userRes?.legacy?.screen_name ||
+          userRes?.screen_name ||
+          '';
+        const authorName =
+          userRes?.core?.name ||
+          userRes?.legacy?.name ||
+          userRes?.name ||
+          handle;
         const fullText =
           node.note_tweet?.note_tweet_results?.result?.text ||
           node.details?.full_text ||
@@ -966,24 +993,26 @@
 
         if (!fullText.startsWith('RT @')) {
           const publishedAtMs =
-            Number(node.details?.created_at_ms) ||
+            Number(node.details?.created_at_ms || node.details?.createdAtMs) ||
             (node.legacy?.created_at ? Date.parse(node.legacy.created_at) : 0) ||
             0;
           const mediaArr =
             node.media_entities2 ||
+            node.media_entities ||
             node.legacy?.extended_entities?.media ||
             node.legacy?.entities?.media ||
             [];
 
           for (const m of mediaArr) {
-            if (!m?.video_info) continue;
+            const vInfo = m?.video_info || m?.media_info?.video_info;
+            if (!vInfo) continue;
             // Ensure video belongs to this tweet's author, not an embedded third-party video
             const expUrl = String(m.expanded_url || '');
             const urlMatch = expUrl.match(/(?:x\.com|twitter\.com)\/([A-Za-z0-9_]{1,15})\/status\//i);
             if (urlMatch && handle && urlMatch[1].toLowerCase() !== handle.toLowerCase()) continue;
 
-            const durationMs = Number(m.video_info.duration_millis) || 0;
-            const streamUrl = pickBestVideoStreamUrl(m.video_info.variants);
+            const durationMs = Number(vInfo.duration_millis || vInfo.duration_ms || vInfo.durationMillis) || 0;
+            const streamUrl = pickBestVideoStreamUrl(vInfo.variants);
             recordCandidate({
               tweetId,
               handle,
@@ -1006,7 +1035,7 @@
     }
 
     walk(rootNode);
-    return { bottomCursor, reachedEnd, oldestSeenMs };
+    return { bottomCursor, reachedEnd, oldestSeenMs, videoTweetsSeen };
   }
 
   function parseSsrHtmlVideos(htmlText, followedSet, collectedVideos, cutoffMs) {
@@ -1059,7 +1088,6 @@
   }
 
   async function harvestLongFormVideos(accounts) {
-    const ct0 = getCsrfToken();
     const nowMs = Date.now();
     const cutoffMs = nowMs - VIDEO_WINDOW_MS;
     const sinceDate = new Date(cutoffMs).toISOString().slice(0, 10);
@@ -1068,81 +1096,77 @@
     );
     const collectedVideos = new Map();
     const searchQuery = `filter:follows filter:native_video -filter:retweets since:${sinceDate}`;
+    let totalApiResponses = 0;
+    let totalVideoTweets = 0;
 
-    // Strategy 1: Live 2026 x-web Search iframe (intercepts X's own authenticated Search GraphQL responses)
-    await new Promise((resolve) => {
-      const attach = () => {
-        const iframe = document.createElement('iframe');
-        iframe.src = `${location.origin}/search?q=${encodeURIComponent(searchQuery)}&src=typed_query&f=live&ctv_video_sync=1`;
-        Object.assign(iframe.style, {
-          position: 'fixed',
-          width: '420px',
-          height: '620px',
-          right: '0px',
-          bottom: '0px',
-          opacity: '0.01',
-          pointerEvents: 'none',
-          zIndex: '-1',
-          border: 'none'
-        });
+    const runSearchPass = (mode) =>
+      new Promise((resolve) => {
+        const attach = () => {
+          const iframe = document.createElement('iframe');
+          const modeParam = mode === 'live' ? '&f=live' : '';
+          iframe.src = `${location.origin}/search?q=${encodeURIComponent(searchQuery)}&src=typed_query${modeParam}&ctv_video_sync=1`;
+          Object.assign(iframe.style, {
+            position: 'fixed',
+            width: '420px',
+            height: '620px',
+            right: '0px',
+            bottom: '0px',
+            opacity: '0.01',
+            pointerEvents: 'none',
+            zIndex: '-1',
+            border: 'none'
+          });
 
-        const cleanup = () => {
-          window.removeEventListener('message', onMsg);
-          clearTimeout(safetyTimer);
-          iframe.remove();
-          resolve();
-        };
+          const cleanup = () => {
+            window.removeEventListener('message', onMsg);
+            clearTimeout(safetyTimer);
+            iframe.remove();
+            resolve();
+          };
 
-        const onMsg = (event) => {
-          if (event.origin !== location.origin) return;
-          const data = event.data;
-          if (!data || data.source !== MSG_SOURCE || data.type !== 'VIDEO_HARVEST_COMPLETE') return;
-          if (Array.isArray(data.videos)) {
-            for (const v of data.videos) {
-              if (!v || !v.tweet_id || !v.handle || !v.stream_url) continue;
-              if (followedSet.size > 0 && !followedSet.has(String(v.handle).toLowerCase())) continue;
-              if ((v.duration_seconds || 0) * 1000 < MIN_LONG_FORM_VIDEO_MS) continue;
-              if ((v.published_at_ms || 0) < cutoffMs) continue;
-              if (!collectedVideos.has(v.tweet_id)) {
-                collectedVideos.set(v.tweet_id, v);
+          const onMsg = (event) => {
+            if (event.origin !== location.origin) return;
+            const data = event.data;
+            if (!data || data.source !== MSG_SOURCE || data.type !== 'VIDEO_HARVEST_COMPLETE') return;
+            totalApiResponses += Number(data.apiResponsesSeen) || 0;
+            totalVideoTweets += Number(data.videoTweetsSeen) || 0;
+            if (Array.isArray(data.videos)) {
+              for (const v of data.videos) {
+                if (!v || !v.tweet_id || !v.handle || !v.stream_url) continue;
+                if (followedSet.size > 0 && !followedSet.has(String(v.handle).toLowerCase())) continue;
+                if ((v.duration_seconds || 0) * 1000 < MIN_LONG_FORM_VIDEO_MS) continue;
+                if ((v.published_at_ms || 0) < cutoffMs) continue;
+                if (!collectedVideos.has(v.tweet_id)) {
+                  collectedVideos.set(v.tweet_id, v);
+                }
               }
             }
-          }
-          cleanup();
+            cleanup();
+          };
+
+          const safetyTimer = setTimeout(cleanup, 45000);
+          window.addEventListener('message', onMsg);
+          document.body.appendChild(iframe);
         };
 
-        const safetyTimer = setTimeout(cleanup, 55000);
-        window.addEventListener('message', onMsg);
-        document.body.appendChild(iframe);
-      };
+        if (document.body) attach();
+        else document.addEventListener('DOMContentLoaded', attach, { once: true });
+      });
 
-      if (document.body) attach();
-      else document.addEventListener('DOMContentLoaded', attach, { once: true });
-    });
-
-    // Strategy 2: Logged-out SSR profile scan fallback if live Search iframe yielded nothing
-    if (collectedVideos.size === 0 && accounts && accounts.length > 0) {
-      const sampleAccounts = accounts.slice(0, 35);
-      for (const acc of sampleAccounts) {
-        if (!acc?.handle) continue;
-        try {
-          const resp = await fetch(`${location.origin}/${encodeURIComponent(acc.handle)}`, {
-            credentials: 'omit',
-            headers: { accept: 'text/html' }
-          });
-          if (resp.status === 429) break;
-          if (!resp.ok) continue;
-          const html = await resp.text();
-          parseSsrHtmlVideos(html, followedSet, collectedVideos, cutoffMs);
-        } catch (_) {}
-      }
-    }
+    // Strategy 1: Live 2026 x-web Search iframes (Latest + Top) intercepting api.x.com/graphql & x.com/i/api/graphql
+    await runSearchPass('live');
+    await runSearchPass('top');
 
     // Sort strictly reverse chronological (newest first)
-    return Array.from(collectedVideos.values()).sort((a, b) => {
+    const videos = Array.from(collectedVideos.values()).sort((a, b) => {
       if (b.published_at_ms !== a.published_at_ms) return b.published_at_ms - a.published_at_ms;
       return b.tweet_id.localeCompare(a.tweet_id);
     });
+
+    console.info(
+      `[CTV X Sync] Video harvest complete: ${videos.length} long-form (15m+) videos from ${totalVideoTweets} video tweets across ${totalApiResponses} API responses`
+    );
+    return { videos, apiResponsesSeen: totalApiResponses, videoTweetsSeen: totalVideoTweets };
   }
 
   async function uploadVideosToGitHub(videos) {
@@ -1254,25 +1278,41 @@
       }
 
       let videoCount = 0;
+      let videoStats = { apiResponsesSeen: 0, videoTweetsSeen: 0 };
+      let skippedEmptyOverwrite = false;
       try {
-        const videos = await harvestLongFormVideos(sortedAccounts);
-        videoCount = await uploadVideosToGitHub(videos);
+        const harvest = await harvestLongFormVideos(sortedAccounts);
+        videoStats = {
+          apiResponsesSeen: harvest.apiResponsesSeen,
+          videoTweetsSeen: harvest.videoTweetsSeen
+        };
+        if (harvest.videos.length > 0 || harvest.apiResponsesSeen > 0) {
+          videoCount = await uploadVideosToGitHub(harvest.videos);
+        } else {
+          skippedEmptyOverwrite = true;
+          console.warn('[CTV X Sync] 0 Search GraphQL responses intercepted; skipping x-videos.json overwrite');
+        }
       } catch (vidErr) {
         console.warn('[CTV X Sync] Long-form video sync error:', vidErr);
       }
 
       const doneAt = Date.now();
       GM_setValue(STORAGE_KEYS.LAST_SYNC_MS, doneAt);
+      const statusDetail = skippedEmptyOverwrite
+        ? `Synced ${accountCount} accounts (video search saw 0 API responses — kept existing x-videos.json)`
+        : `Synced ${accountCount} accounts & ${videoCount} long-form videos (scanned ${videoStats.videoTweetsSeen} video posts / ${videoStats.apiResponsesSeen} API pages)`;
       GM_setValue(
         STORAGE_KEYS.LAST_SYNC_STATUS,
-        `Synced ${accountCount} accounts & ${videoCount} long-form videos at ${new Date(doneAt).toLocaleString()}`
+        `${statusDetail} at ${new Date(doneAt).toLocaleString()}`
       );
 
       showBanner(
-        videosOnly
-          ? `Synced ${videoCount} long-form X videos (15m+, 30d) to CTV News TV!`
-          : `Synced ${accountCount} accounts & ${videoCount} long-form X videos to CTV News TV!`,
-        { durationMs: manual ? 8000 : 4500 }
+        skippedEmptyOverwrite
+          ? `Video scan saw 0 X API responses (kept existing feed). Check console logs.`
+          : videosOnly
+            ? `Synced ${videoCount} long-form X videos (15m+, 30d) • scanned ${videoStats.videoTweetsSeen} video posts`
+            : `Synced ${accountCount} accounts & ${videoCount} long-form X videos (15m+, 30d)!`,
+        { isError: skippedEmptyOverwrite, durationMs: manual ? 8500 : 4500 }
       );
     } catch (err) {
       console.error('[CTV X Sync] Sync error:', err);
