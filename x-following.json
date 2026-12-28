@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-25T00:08:24.210Z",
-  "total_following_scanned": 1854,
+  "updated_at": "2026-12-28T15:51:37.884Z",
+  "total_following_scanned": 1860,
   "accounts": [
     {
       "handle": "SpaceX",
@@ -17,6 +17,48 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@TWiT)"
+    },
+    {
+      "handle": "JamesTrvdes",
+      "name": "James",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@JamesTrvdes)"
+    },
+    {
+      "handle": "jonathanzliu",
+      "name": "jonathan liu",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@jonathanzliu)"
+    },
+    {
+      "handle": "6peKep",
+      "name": "けんいち",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@6peKep)"
+    },
+    {
+      "handle": "kaipatragnoni1",
+      "name": "Kai Patragnoni",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@kaipatragnoni1)"
+    },
+    {
+      "handle": "NickWickClips",
+      "name": "NickWickClips",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@NickWickClips)"
+    },
+    {
+      "handle": "RadioGenoa",
+      "name": "RadioGenoa",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@RadioGenoa)"
     },
     {
       "handle": "macintogdev",
@@ -1048,6 +1090,13 @@
       "subtitle": "Live Broadcast • X (@tylerwatt)"
     },
     {
+      "handle": "PolemicistPunk",
+      "name": "A. J. A.",
+      "followers_count": 0,
+      "verified": true,
+      "subtitle": "Live Broadcast • X (@PolemicistPunk)"
+    },
+    {
       "handle": "KishanBagaria",
       "name": "Kishan Bagaria",
       "followers_count": 0,
@@ -1728,7 +1777,7 @@
     },
     {
       "handle": "DrewPavlou",
-      "name": "Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼",
+      "name": "Drew Pavlou",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@DrewPavlou)"
@@ -1903,7 +1952,7 @@
     },
     {
       "handle": "DrRitaDed",
-      "name": "Dr. Rita Ded 🏳️‍🌈🇻🇪🇮🇱🇺🇦🇵🇸",
+      "name": "Dr. Rita Ded 🏳️‍🌈🇨🇺🇮🇱🇺🇦🇵🇸",
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@DrRitaDed)"
@@ -2908,13 +2957,6 @@
       "followers_count": 0,
       "verified": true,
       "subtitle": "Live Broadcast • X (@AriGoldkind)"
-    },
-    {
-      "handle": "diana_murphy613",
-      "name": "Diana Murphy",
-      "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@diana_murphy613)"
     },
     {
       "handle": "donstewartTO",
@@ -6914,11 +6956,11 @@
       "subtitle": "Live Broadcast • X (@BBCClick)"
     },
     {
-      "handle": "gregjames",
-      "name": "Greg James",
+      "handle": "N341_",
+      "name": "KEN",
       "followers_count": 0,
-      "verified": true,
-      "subtitle": "Live Broadcast • X (@gregjames)"
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@N341_)"
     },
     {
       "handle": "AdvenVilla",
@@ -7164,13 +7206,6 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@muromachi66)"
-    },
-    {
-      "handle": "PolemicistPunk",
-      "name": "A. J. A.",
-      "followers_count": 0,
-      "verified": false,
-      "subtitle": "Live Broadcast • X (@PolemicistPunk)"
     },
     {
       "handle": "DebateThoughts",
@@ -8025,6 +8060,13 @@
       "followers_count": 0,
       "verified": false,
       "subtitle": "Live Broadcast • X (@PaulOleniuk)"
+    },
+    {
+      "handle": "diana_murphy613",
+      "name": "Diana Murphy",
+      "followers_count": 0,
+      "verified": false,
+      "subtitle": "Live Broadcast • X (@diana_murphy613)"
     },
     {
       "handle": "StittLogan",
