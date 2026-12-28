@@ -1,9 +1,43 @@
 {
   "version": 1,
   "source_account": "alexkillby",
-  "updated_at": "2026-12-28T15:52:01.472Z",
+  "updated_at": "2026-12-28T16:04:57.496Z",
   "min_duration_seconds": 900,
   "window_days": 30,
-  "total_videos": 0,
-  "videos": []
+  "total_videos": 3,
+  "videos": [
+    {
+      "tweet_id": "2137556683044069693",
+      "handle": "Ducnghia16",
+      "author_name": "🌸🎵 Beautiful Melody 🎶💖",
+      "title": "Did you know? Wolfgang Amadeus Mozart completed his Piano Concerto No. 20 in D minor, K. 466, on February 1…",
+      "published_at_ms": 1798468201000,
+      "published_at": "2026-12-28T14:30:01.000Z",
+      "duration_seconds": 1853,
+      "stream_url": "https://video.twimg.com/amplify_video/2137472799602364416/pl/PAUZciGFfbjwUJwP.m3u8?tag=29&tp=1",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137472799602364416/img/MjPXp5Z2Z9w9DBmm.jpg"
+    },
+    {
+      "tweet_id": "2137499124547096934",
+      "handle": "MarioNawfal",
+      "author_name": "Mario Nawfal",
+      "title": "🚨🇺🇸🇨🇺 The strike on Havana may be a trap. All it could take is one stray shot from Cuba to justify sen…",
+      "published_at_ms": 1798454478000,
+      "published_at": "2026-12-28T10:41:18.000Z",
+      "duration_seconds": 1755,
+      "stream_url": "https://video.twimg.com/amplify_video/2137497024236761088/pl/UE4TyI23MeOoDurr.m3u8?tag=29&v=479&tp=1",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137497024236761088/img/lIRcwU7a4V9PCn6n.jpg"
+    },
+    {
+      "tweet_id": "2134082046305923135",
+      "handle": "nickshirleyy",
+      "author_name": "Nick Shirley",
+      "title": "🚨 Here is the full 36-minute video exposing Canada’s fraud, waste and abuse. In a 1.5 mile radius there is…",
+      "published_at_ms": 1797639783000,
+      "published_at": "2026-12-19T00:23:03.000Z",
+      "duration_seconds": 2189,
+      "stream_url": "https://video.twimg.com/amplify_video/2134060906996973568/pl/r4EcuFxN2qP2jXXU.m3u8?tag=29&tp=1",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134060906996973568/img/bkmClfKQyMZX2ZVl.jpg"
+    }
+  ]
 }
