@@ -1,10 +1,10 @@
 {
-  "version_code": 3,
-  "version_name": "1.1.1",
+  "version_code": 4,
+  "version_name": "1.2.0",
   "apk_url": "https://drive.usercontent.google.com/download?id=1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX&export=download&confirm=t",
   "gdrive_file_id": "1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX",
-  "sha256": "8b312a2c178e6005db535f762c9e48cf1b53c150262b96c86cea96eb9b2764dd",
-  "size_bytes": 9894591,
-  "release_notes": "Test release v1.1.1 for Android TV in-app self-updater verification",
-  "updated_at": "2026-12-28T16:26:00Z"
+  "sha256": "c037ffc6be854f161ee21b29c94896b785405aafb6bce2c035456a172e5aa8cd",
+  "size_bytes": 9935551,
+  "release_notes": "Restored Settings (X username gating) & Firebase remote channel manifest alongside in-app Google Drive self-updater",
+  "updated_at": "2026-12-28T16:37:08Z"
 }
