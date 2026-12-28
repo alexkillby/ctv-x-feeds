@@ -1,10 +1,10 @@
 {
-  "version_code": 2,
-  "version_name": "1.1.0",
+  "version_code": 3,
+  "version_name": "1.1.1",
   "apk_url": "https://drive.usercontent.google.com/download?id=1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX&export=download&confirm=t",
   "gdrive_file_id": "1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX",
-  "sha256": "c1129399a1174f7d764e8d2e765944f5c43c286d1c477f030db44bc98df4ee7b",
+  "sha256": "8b312a2c178e6005db535f762c9e48cf1b53c150262b96c86cea96eb9b2764dd",
   "size_bytes": 9894591,
-  "release_notes": "In-app Android TV self-updater (Google Drive direct download + SHA-256 verification) and X On Demand (15m+, 30 days)",
-  "updated_at": "2026-12-28T16:22:57Z"
+  "release_notes": "Test release v1.1.1 for Android TV in-app self-updater verification",
+  "updated_at": "2026-12-28T16:26:00Z"
 }
