@@ -1,10 +1,10 @@
 {
-  "version_code": 7,
-  "version_name": "1.2.3",
+  "version_code": 8,
+  "version_name": "1.2.4",
   "apk_url": "https://drive.usercontent.google.com/download?id=1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX&export=download&confirm=t",
   "gdrive_file_id": "1H8vzZzdqgvJpdttihU5HZfO9rOSi7cdX",
-  "sha256": "331d3986aa7662e5b1f6a0aa321c6b3756580660a3e858b4cfb08ab1ac8820c4",
-  "size_bytes": 9935551,
-  "release_notes": "Reduce CTV News Channel top-left pixel mask to 1dp x 1dp",
-  "updated_at": "2026-12-28T16:47:27Z"
+  "sha256": "27c5ded24638fe7ec33d4d2ce35dfc56f574587dd6d30187d161e9137958a33d",
+  "size_bytes": 9902376,
+  "release_notes": "Fix APK packaging by compacting multi-bucket DEX slices from 10 down to 3 DEX files for clean Nvidia Shield installs",
+  "updated_at": "2026-12-30T00:07:19Z"
 }
